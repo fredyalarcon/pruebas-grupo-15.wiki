@@ -3,5 +3,5 @@
 
 ### 2. [Resultados de la estrategia para la semana 1](Resultados-de-la-estrategia-para-la-semana-1)
 
-### 3. [Análisis de los pros/contras de las herramientas usadas]
+### 3. [Análisis de los pros/contras de las herramientas usadas](Análisis-de-los-pros-contras-de-las-herramientas-usadas)
 
