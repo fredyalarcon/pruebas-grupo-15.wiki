@@ -8,7 +8,7 @@ A continuación, encontraremos enlaces donde se detallaran las estrategias reali
 
 [Análisis Monkeys](Resultados-de-la-estrategia-para-la-semana-1)
 
-[Análisis Rippers]()
+[Análisis Rippers](Análisis_Rippers)
 
 ## Cypress
 
