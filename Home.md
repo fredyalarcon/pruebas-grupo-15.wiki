@@ -10,3 +10,4 @@ https://github.com/fredyalarcon/pruebas-grupo-15/blob/main/inventario-pruebas-ex
 
 ### 5. Vídeo estrategia link: 
 
+https://youtu.be/HmOUKfbvVDU
