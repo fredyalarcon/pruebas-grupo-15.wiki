@@ -5,3 +5,5 @@
 
 ### 3. [Análisis de los pros/contras de las herramientas usadas](Análisis-de-los-pros-contras-de-las-herramientas-usadas)
 
+### 4. [Limitaciones, costos adicionales al presupuesto, ventajas y desventajas del proceso de pruebas propuesto para las 8 semana.](Limitaciones,-costos-adicionales-al-presupuesto,-ventajas-y-desventajas)
+
