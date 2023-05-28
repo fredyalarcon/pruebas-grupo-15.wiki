@@ -6,5 +6,5 @@ En contra parte, los Rippers nos ofrecen una amplia cobertura de la aplicación,
 
 A continuación, encontraremos enlaces donde se detallaran las estrategias realizadas.
 
-[Análisis Monkeys]()
+[Análisis Monkeys](Resultados-de-la-estrategia-para-la-semana-1)
 [Análisis Rippers]()
