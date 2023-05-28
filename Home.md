@@ -12,4 +12,4 @@ https://github.com/fredyalarcon/pruebas-grupo-15/blob/main/inventario-pruebas-ex
 
 ### https://youtu.be/HmOUKfbvVDU
 
-### [Retrospectiva Daki](Retrospectiva-DAKI%E2%80%8B)
+### 6. [Retrospectiva Daki](Retrospectiva-DAKI%E2%80%8B)
