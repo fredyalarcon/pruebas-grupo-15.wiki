@@ -9,3 +9,19 @@ A continuación, encontraremos enlaces donde se detallaran las estrategias reali
 [Análisis Monkeys](Resultados-de-la-estrategia-para-la-semana-1)
 
 [Análisis Rippers]()
+
+## Cypress
+
+### Pros: 
+* Cuanta con una buena documentación y foros para resolver los posibles issues. 
+* La herramienta facilita la ejecución y detección de errores. 
+* Tiene un buen rendimiento y no demanda muchos recursos de máquina.
+* Permite usar una interfaz gráfica para ejecutar las pruebas
+* Se pueden editar las pruebas en tiempo real durante la ejecución.
+
+### Contras: 
+* Encontramos errores con las cookies durante la ejecución de las pruebas.
+* En la versión free existe una limitación en el número de ejecuciones de pruebas igual a 100.
+* Es más estricto con el uso de selectores para encontrar elementos de la aplicación.
+* La curva de aprendizaje es mayor al ser una herramienta de uso general.
+* limitaciones en la versión free como generación de reportes y guardado en la nube.
