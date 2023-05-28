@@ -1,3 +1,5 @@
+## Estrategia final: 
+
 ### 1. Inventario de prueba exploratorias: 
 https://github.com/fredyalarcon/pruebas-grupo-15/blob/main/inventario-pruebas-exploratorias.xlsx 
 ![image](https://github.com/fredyalarcon/pruebas-grupo-15/assets/124097969/4eb45b1d-f1fc-451c-b8fa-7082c91a3127)
