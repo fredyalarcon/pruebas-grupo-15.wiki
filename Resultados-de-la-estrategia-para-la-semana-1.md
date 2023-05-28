@@ -81,7 +81,7 @@ Pros:
 4. Facilita la prueba en diferentes tamaños de resolución y diferentes browsers. 
 
 ### Incidentes:
-Error en consola luego de escribir la primera letra en el campo de búsqueda. Excepción no controlada. https://github.com/hmauryuniandes/pruebas-automatizadas/issues/1
+Error en consola luego de escribir la primera letra en el campo de búsqueda. Excepción no controlada. https://github.com/fredyalarcon/pruebas-grupo-15/issues/22
 ![image](https://github.com/fredyalarcon/pruebas-grupo-15/assets/124097969/697e3610-6059-4028-9a33-5bf1068ac8b1)
 
 No se puede navegar atrás desde la pantalla Code Injection en resolución media luego de haber editado el contenido. También genera un error en consola. https://github.com/hmauryuniandes/pruebas-automatizadas/issues/2
