@@ -1,5 +1,4 @@
-Durante la semana número uno, obtuvimos los siguientes resultados:
-***
+# Durante la semana número uno, obtuvimos los siguientes resultados:
 
 1. Se completó el documento de la definición de la estrategia definido para 8 semanas de trabajo.
 2. Generación de pruebas de reconocimiento, para ello utilizamos el script llamado smart-monkey.cy.js, el cual se encuentra disponible en el repositorio de monkey-cypress.
