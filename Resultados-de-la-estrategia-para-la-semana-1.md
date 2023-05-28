@@ -41,7 +41,7 @@ Incidentes encontrados: 2
 Numero de errores del lado de cypress: 7
 
 ### Contras:
-Eventos inválidos que rompen la prueba, pero la aplicación sigue funcionando sin error.
+1. Eventos inválidos que rompen la prueba, pero la aplicación sigue funcionando sin error.
 Como se puede ver en la siguiente imagen al no existir ningún elemento scrollable en el sitio en esta parte de la aplicación el evento ScrollTo genera un error, para prevenir esto se puede validar previamente que existan elementos scrollable antes de hacer esta acción. En nuestro caso usamos el parámetro option = {ensureScrollable: false} para evitar este error:
 ![image](https://github.com/fredyalarcon/pruebas-grupo-15/assets/124097969/bddbc621-1a88-432b-b7fe-d296ad2fc298)
 
