@@ -1,1 +1,1 @@
-Welcome to the pruebas-grupo-15 wiki!
+# Resultados de la estrategia para la semana 1
