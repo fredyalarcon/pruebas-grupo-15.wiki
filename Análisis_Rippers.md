@@ -25,6 +25,7 @@ A continuación, se muestran algunas capturas de pantalla resultado de la ejecuc
 ![image](https://github.com/fredyalarcon/pruebas-grupo-15/assets/124097969/f28db8b7-b687-4cc9-8cf9-e2adccb0d2b7)
 
 **Reportes**
+
 La ejecución del Ripper genera reportes en formatos html que integra todas las pruebas ejecutas con el Ripper. A continuación, un ejemplo de un reporte generado con la herramienta:
 ![image](https://github.com/fredyalarcon/pruebas-grupo-15/assets/124097969/b2ca6e9d-dc7c-434a-8db2-5c423ae820a4)
 Cada uno de los puntos en la imagen anterior permite obtener información con referencia a la prueba y su respectivo estado. El siguiente es un ejemplo del estado 16
